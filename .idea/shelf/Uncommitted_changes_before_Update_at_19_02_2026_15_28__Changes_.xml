@@ -1,0 +1,19 @@
+<changelist name="Uncommitted_changes_before_Update_at_19_02_2026_15_28_[Changes]" date="1771514905749" recycled="true" deleted="true">
+  <option name="PATH" value="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_19_02_2026_15_28_[Changes]/shelved.patch" />
+  <option name="DESCRIPTION" value="Uncommitted changes before Update at 19/02/2026 15:28 [Changes]" />
+  <binary>
+    <option name="BEFORE_PATH" value="target/classes/org/opencart/pages/LoginPage.class" />
+    <option name="AFTER_PATH" />
+    <option name="SHELVED_PATH" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="target/test-classes/org/opencart/stepdefs/LoginPageStepDef.class" />
+    <option name="AFTER_PATH" />
+    <option name="SHELVED_PATH" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="target/test-classes/runner/TestRunner.class" />
+    <option name="AFTER_PATH" />
+    <option name="SHELVED_PATH" />
+  </binary>
+</changelist>
