@@ -124,7 +124,21 @@
       <option name="project" value="LOCAL" />
       <updated>1771515505203</updated>
     </task>
-    <option name="localTasksCounter" value="5" />
+    <task id="LOCAL-00005" summary="cucumber framework startup">
+      <created>1771515533453</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1771515533453</updated>
+    </task>
+    <task id="LOCAL-00006" summary="cucumber framework startup">
+      <created>1771515556880</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1771515556880</updated>
+    </task>
+    <option name="localTasksCounter" value="7" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
