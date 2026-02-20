@@ -2,7 +2,7 @@
 <project version="4">
   <component name="CompilerConfiguration">
     <bytecodeTargetLevel>
-      <module name="CucumberCrashCourse" target="17" />
+      <module name="CucumberCrashCourse" target="10" />
     </bytecodeTargetLevel>
   </component>
 </project>

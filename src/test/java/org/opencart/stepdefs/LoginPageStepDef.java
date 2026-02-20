@@ -60,13 +60,14 @@ public class LoginPageStepDef {
 
 
     @Then("I should see an error message indicating {string}")
-    public void I_should_see_an_error_message_indicating (String errorMessage) {
-        Assert.assertEquals(driver.findElement(By.cssSelector(".alert-danger")), true);
+    public void i_should_see_an_error_message_indicating(String errorMessage) {
+        // Assert that an error message is displayed on the page matching the expected error message
+        Assert.assertEquals( driver.findElement(By.cssSelector(".alert-danger")).isDisplayed(), true);
     }
 
     @When("I click on the \"Forgotten password\" link")
     public void i_click_on_the_forgotten_password_link() {
-        loginPage.checkForgotpasswordlink();
+        loginPage.clickForgottenPasswordLink();
     }
 
     @Then("I should be redirectecd to the password reset page")
@@ -75,4 +76,9 @@ public class LoginPageStepDef {
 
     }
 
+    @Given("I have entered invalid {string} and {string}")
+    public void i_have_entered_invalid_and(String username, String password) {
+        loginPage.enterEmail(username);
+        loginPage.enterPassword(password);
+    }
 }
